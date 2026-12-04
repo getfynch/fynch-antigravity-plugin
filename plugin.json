@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "fynch",
+  "displayName": "Fynch",
+  "version": "1.1.0",
+  "description": "Live SEO, AEO & local visibility audits, JSON-LD and llms.txt fixes, Brand Voice guidelines, verified links, anti-slop copy grading, and AI analytics.",
+  "author": {
+    "name": "Fynch",
+    "url": "https://getfynch.com"
+  },
+  "homepage": "https://app.getfynch.com/mcp",
+  "repository": "https://github.com/getfynch/fynch-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "aeo",
+    "local-seo",
+    "local-visibility",
+    "ai-search",
+    "brand-voice",
+    "marketing",
+    "analytics",
+    "schema",
+    "copywriting"
+  ],
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Audit our homepage for SEO and AI search citability and generate framework fixes",
+    "Run a local business and AI search visibility audit for a US business",
+    "Load our Brand Voice guidelines, check AI bot traffic, and draft copy using only verified sitemap links"
+  ]
+}
